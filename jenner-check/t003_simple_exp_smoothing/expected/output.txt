@@ -1,0 +1,23 @@
+
+Exponential Smoothing Forecast for pollution
+Method: SIMPLE
+Number of Observations: 28
+Forecast Periods: 2
+
+Fit Statistics:
+  RMSE     = 25.0735
+  MAE      = 19.1747
+  MAPE     = 23.0289
+  MSE      = 628.6796
+  AIC      = 175.9778
+
+Smoothing Weights:
+  ALPHA      = 0.0715
+
+Forecasts:
+  Period     Predict        
+  1          93.3633        
+  2          93.3633        
+
+
+

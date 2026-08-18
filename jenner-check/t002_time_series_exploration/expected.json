@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T17:10:00Z",
+  "_captured_run_id": "r_a4a043889b7740ff8da01ac3a5da8949",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC TIMESERIES data=Work.preProcessedData",
+    "NOTE: Seasonality: 12",
+    "NOTE: PROC ARIMA data=Work.preProcessedData",
+    "NOTE: PROC ARIMA completed. 1 model(s) estimated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

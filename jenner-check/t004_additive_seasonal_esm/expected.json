@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-18T17:10:00Z",
+  "_captured_run_id": "r_6e20ca7f65be43c9a635db05397e7e4f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC ESM data=Work.preProcessedData",
+    "NOTE: Using Python for ESM estimation"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
