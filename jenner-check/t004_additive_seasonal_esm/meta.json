@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_additive_seasonal_esm",
+  "source_file": "additive seasonal exponential smoothing.sas",
+  "source_blob_sha": "93b39a7b857319781fc522a142824db65aed96fb",
+  "source_commit": "cd95a01a1e1cf89981b4af318fc171538b914749",
+  "notes": "PROC ESM additive-seasonal exponential smoothing forecast (seasonality=12, back=2 lead=2) of the monthly pollution series. PROJECT.MONTHLYDATASET substituted with the same 30-month aggregation used in t002/t003, built from this repo's own cleaned_data_air_pollution.csv."
+}

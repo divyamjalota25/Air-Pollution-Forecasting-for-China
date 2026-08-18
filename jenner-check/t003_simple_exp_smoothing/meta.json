@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_simple_exp_smoothing",
+  "source_file": "simple exponential smoothing.sas",
+  "source_blob_sha": "f806ce1ab5e6c17ea7b1d0e1b4277bdaec6e7285",
+  "source_commit": "cd95a01a1e1cf89981b4af318fc171538b914749",
+  "notes": "PROC ESM simple exponential smoothing forecast of the monthly pollution series (back=2 lead=2). PROJECT.MONTHLYDATASET substituted with the same 30-month aggregation used in t002, built from this repo's own cleaned_data_air_pollution.csv."
+}

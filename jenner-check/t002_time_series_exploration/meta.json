@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_time_series_exploration",
+  "source_file": "Time Series Exploration.sas",
+  "source_blob_sha": "82870bb8ef0bc7baa877bd8975549ea3f65e3e77",
+  "source_commit": "cd95a01a1e1cf89981b4af318fc171538b914749",
+  "notes": "PROC TIMESERIES decomposition + crosscorrelation plots and a PROC ARIMA ADF stationarity test on the monthly pollution series; PROJECT.MONTHLYDATASET substituted with a 30-month average/total aggregation built from this repo's own cleaned_data_air_pollution.csv (same aggregation the repo's datapreparation.sas performs)."
+}

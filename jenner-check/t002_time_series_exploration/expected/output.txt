@@ -1,0 +1,51 @@
+Name of Variable = pollution
+
+Number of Observations    30
+
+Descriptive Statistics
+
+  Mean                93.5364
+  Std Dev             22.8961
+  Minimum             40.5470
+  Maximum            150.3214
+
+Autocorrelations
+
+  Lag    Correlation    Std Error
+  ---    -----------    ---------
+  Lag   1    -0.202544     0.182574
+  Lag   2    -0.064722     0.189916
+  Lag   3     0.025047     0.190650
+  Lag   4     0.230146     0.190760
+  Lag   5    -0.176261     0.199801
+  Lag   6    -0.415249     0.204919
+  Lag   7     0.029007     0.231273
+  Lag   8    -0.006310     0.231394
+  Lag   9    -0.106590     0.231400
+  Lag  10    -0.161184     0.233031
+  Lag  11     0.173013     0.236718
+  Lag  12     0.142111     0.240896
+  Lag  13     0.051757     0.243675
+  Lag  14     0.048822     0.244041
+
+Model: ARIMA(1,0,0)
+
+Parameter Estimates:
+Parameter      Estimate      Std Error     t Value       Pr > |t|
+-----------    ----------    ----------    ----------    ----------
+ar1               -0.1978        0.1764         -1.12        0.2718
+intercept         93.5924        3.3786         27.70        0.0000
+
+Fit Statistics:
+  AIC: 276.7501
+  BIC: 280.9537
+  Variance Estimate: 520.501281
+
+ADF Unit Root Test:
+  Test Statistic: -6.410521
+  p-value: 0.000000
+  Lags Used: 0
+  Critical Value (1%): -3.679060
+  Critical Value (10%): -2.623158
+  Critical Value (5%): -2.967882
+

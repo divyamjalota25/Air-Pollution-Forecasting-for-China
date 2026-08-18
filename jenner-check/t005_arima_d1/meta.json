@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_arima_d1",
+  "source_file": "ARIMA D-1.sas",
+  "source_blob_sha": "7c570149de9e4bf908f73820210578ac67a70173",
+  "source_commit": "cd95a01a1e1cf89981b4af318fc171538b914749",
+  "notes": "PROC ARIMA with a seasonal (lag-12) difference of the monthly pollution series, ML estimation, 2-period forecast and outlier detection. PROJECT.MONTHLYDATASET substituted with the same 30-month aggregation used in t002-t004, built from this repo's own cleaned_data_air_pollution.csv."
+}
